@@ -28,22 +28,16 @@ _Note: Adda-Bot is best viewed on Desktop._
 
 ---
 
-## 🚧 Coming Soon: ParentBridges AI *(M.S. AI Capstone)*
-
-**ParentBridges AI** is an upcoming open-source, privacy-conscious communication analysis application designed to bring objective structure and clarity to co-parenting message logs.
-
-- **Multi-Model NLP Pipeline:** Combines **RoBERTa** sentiment classification and **BERTopic** zero-shot topic modeling to detect escalation risk, and summarize action items.
-- **Built for Clarity & De-escalation:** Transforms unstructured message threads into objective, neutral insights to support healthier communication and record-keeping.
-- **Status:** Finalizing M.S. in Artificial Intelligence capstone release — repository branch and interactive demo launching soon.
-
----
-
 ## 📖 Table of Contents
 
+
 1. **🧠 Machine Learning & AI**
+   **NEW: ParentBridges AI**
+   - [ParentBridges AI](https://github.com/addaweathers/ParentBridges-AI)
+     
    - [Spam E-Mail Detector Using XGBoost](https://github.com/addaweathers/weathers-tech-portfolio/tree/Spam-Email-Detector-XGBoost)
    - [Dockerized Spam Email Classification API](https://github.com/addaweathers/weathers-tech-portfolio/blob/Production-Ready-Spam-Email-Classification-API)
-   - **ParentBridges AI: Co-Parenting Communication Analysis Platform** *(Coming Soon)*
+
 
 2. **📊 Data Analysis & Visualization**
    - [RapidMiner Decision Tree Project](https://github.com/addaweathers/weathers-tech-portfolio/tree/RapidMiner-Decision-Tree)
